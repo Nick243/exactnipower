@@ -1,0 +1,19 @@
+Package: exactnipower
+Title: Exact Power for Non-Inferiority Tests of Two Proportions
+Version: 0.1.0
+Authors@R: 
+    person("Nicholas", "Ollberding", , "nollberding@gmail.com", role = c("aut", "cre"))
+Description: Computes exact power for non-inferiority tests comparing two
+    independent binomial proportions using the Farrington-Manning score
+    statistic. Power is calculated via full binomial enumeration over all
+    possible outcomes, providing exact results without relying on
+    asymptotic or simulation-based approximations.
+License: MIT + file LICENSE
+URL: https://github.com/Nick243/exactnipower
+BugReports: https://github.com/Nick243/exactnipower/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
